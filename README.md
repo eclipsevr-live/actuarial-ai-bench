@@ -4,6 +4,16 @@
 
 A small, reproducible benchmark for evaluating the numerical accuracy of AI systems on term insurance cashflow projections. This is a research tool, not a production valuation engine or a certification of actuarial competence.
 
+## Test it, challenge it, improve it
+
+Actuarial practitioners, researchers, developers, and AI agents are welcome to independently run, critique, extend, or fork this benchmark. You do not need permission to build on the MIT-licensed project. Independent results, failed cases and corrections are especially useful.
+
+- [Report a model evaluation](https://github.com/eclipsevr-live/actuarial-ai-bench/issues/new?template=result-report.md), including unsuccessful or unexpected results.
+- [Report a bug or suggest a task](https://github.com/eclipsevr-live/actuarial-ai-bench/issues/new?template=bug-or-task.md).
+- [Fork the repository](https://github.com/eclipsevr-live/actuarial-ai-bench/fork) or [open a pull request](https://github.com/eclipsevr-live/actuarial-ai-bench/compare).
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for reproducible submissions and [AGENTS.md](AGENTS.md) for AI-assisted contributions. Independent forks and extensions are encouraged; responses and merges are not guaranteed.
+
 ## Quick start
 
 Requires Python 3.10 or later; no dependencies, API keys or paid services.
