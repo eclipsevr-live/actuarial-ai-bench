@@ -1,0 +1,27 @@
+{
+  "one_year": {
+    "pv_premiums": 1106.17,
+    "pv_claims": 2205.73,
+    "pv_net": -1099.56
+  },
+  "ten_year": {
+    "pv_premiums": 7740.46,
+    "pv_claims": 7725.01,
+    "pv_net": 15.45
+  },
+  "no_decrements": {
+    "pv_premiums": 1180.45,
+    "pv_claims": 0.00,
+    "pv_net": 1180.45
+  },
+  "one_month": {
+    "pv_premiums": 100.00,
+    "pv_claims": 1980.20,
+    "pv_net": -1880.20
+  },
+  "no_lapse_discount": {
+    "pv_premiums": 2318.99,
+    "pv_claims": 6956.98,
+    "pv_net": -4637.99
+  }
+}

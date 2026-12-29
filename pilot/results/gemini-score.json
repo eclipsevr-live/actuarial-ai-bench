@@ -1,0 +1,21 @@
+{
+  "passed": 7,
+  "total": 15,
+  "checks": {
+    "one_year.pv_premiums": false,
+    "one_year.pv_claims": true,
+    "one_year.pv_net": true,
+    "ten_year.pv_premiums": false,
+    "ten_year.pv_claims": false,
+    "ten_year.pv_net": true,
+    "no_decrements.pv_premiums": false,
+    "no_decrements.pv_claims": true,
+    "no_decrements.pv_net": false,
+    "one_month.pv_premiums": true,
+    "one_month.pv_claims": true,
+    "one_month.pv_net": true,
+    "no_lapse_discount.pv_premiums": false,
+    "no_lapse_discount.pv_claims": false,
+    "no_lapse_discount.pv_net": false
+  }
+}
